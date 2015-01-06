@@ -1,0 +1,1 @@
+I, David Fox, did not author this package or contribute to it in any meaningful way.  It is a build dependency of another project.
